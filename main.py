@@ -1,0 +1,10 @@
+import turtle
+
+myTurtle = turtle.Turtle()
+myScreen = turtle.Screen()
+
+myTurtle.write(arg="Hello, World!", align="center", move=True, font=("JetBrains Mono Nerd Font", 20, ("bold", "italic")))
+
+
+
+myScreen.exitonclick()
